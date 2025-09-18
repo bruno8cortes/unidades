@@ -43,8 +43,12 @@ window.onload = () => {
     let a = input_unit_type.value;
     let b = output_unit_type.value;
     let n = input_number.value
+    let result = convert(a,b,n)
 
-    console.log("Result: " + convert(a,b, n))
+    console.log("Result: " + result)
 
+    let output = document.getElementById("mevoyasuicidar")
+
+    output.innerText = result + b
   }
 }
